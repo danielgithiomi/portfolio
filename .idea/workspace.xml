@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="dafe07c2-6efc-48f5-9fce-198e77e5fe2e" name="Changes" comment="">
+    <list default="true" id="dafe07c2-6efc-48f5-9fce-198e77e5fe2e" name="Changes" comment="Fix homepage link and social markup&#10;&#10;Point the logo to the site root, remove the stray `aria-` fragment, and update IDE workspace metadata.">
+      <changelist_data name="danielgithiomi" email="danielgithiomi@gmail.com" automatic="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -14,7 +14,13 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="danielgithiomi &lt;danielgithiomi@gmail.com&gt;" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
   </component>
   <component name="GitHubPullRequestSearchHistory"><![CDATA[{
   "lastFilter": {
@@ -30,6 +36,25 @@
 }]]></component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+      <entry key="MS100" value="2.353811056116703E-153" />
+      <entry key="MS500" value="2.980947447277845E-31" />
+      <entry key="S2" value="2.3366226377360187E-8" />
+      <entry key="S5" value="8.860034887285528E-4" />
+      <entry key="S10" value="0.029765810735280722" />
+      <entry key="S30" value="0.3099126036506934" />
+      <entry key="S60" value="0.5566979465120142" />
+      <entry key="M2" value="0.7461219380986022" />
+      <entry key="M5" value="0.8894548833741035" />
+      <entry key="M10" value="0.9431091577193509" />
+      <entry key="M15" value="0.9617037465645845" />
+      <entry key="M30" value="0.9806649512267605" />
+      <entry key="H1" value="0.9902852877967846" />
+      <entry key="H2" value="0.9951307892919325" />
+      <entry key="H4" value="0.9975624237569961" />
+      <entry key="D1" value="0.999593324053645" />
+      <entry key="W1" value="0.9999418933080529" />
+    </decayedCancelled>
+    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
@@ -47,44 +72,25 @@
       <entry key="H4" value="1.0" />
       <entry key="D1" value="1.0" />
       <entry key="W1" value="1.0" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.42422500440194E-8" />
-      <entry key="MS500" value="0.03381952014142859" />
-      <entry key="S2" value="0.4288366160112348" />
-      <entry key="S5" value="0.7127163866243558" />
-      <entry key="S10" value="0.8442253174504754" />
-      <entry key="S30" value="0.9451181948410613" />
-      <entry key="S60" value="0.9721718957268108" />
-      <entry key="M2" value="0.985987776661968" />
-      <entry key="M5" value="0.9943713718800026" />
-      <entry key="M10" value="0.997181714573629" />
-      <entry key="M15" value="0.9981202594159783" />
-      <entry key="M30" value="0.9990596876142978" />
-      <entry key="H1" value="0.9995297332317322" />
-      <entry key="H2" value="0.99976483896551" />
-      <entry key="H4" value="0.9998824125693531" />
-      <entry key="D1" value="0.9999804011346285" />
-      <entry key="W1" value="0.9999972001385722" />
+      <entry key="MS100" value="8.694665148290169E-26" />
+      <entry key="MS500" value="9.724125879816147E-6" />
+      <entry key="S2" value="0.055842225876271655" />
+      <entry key="S5" value="0.3159758214128356" />
+      <entry key="S10" value="0.5866843485683593" />
+      <entry key="S30" value="1.1179234695343216" />
+      <entry key="S60" value="1.449511899494006" />
+      <entry key="M2" value="1.688717897279532" />
+      <entry key="M5" value="1.8653974473713881" />
+      <entry key="M10" value="1.9308798892462797" />
+      <entry key="M15" value="1.9535048921041067" />
+      <entry key="M30" value="1.976542147225219" />
+      <entry key="H1" value="1.9882179706424516" />
+      <entry key="H2" value="1.9940956429549614" />
+      <entry key="H4" value="1.9970444775207405" />
+      <entry key="D1" value="1.9995069477699436" />
+      <entry key="W1" value="1.9999295525664091" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -118,6 +124,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -147,12 +154,29 @@
       <updated>1738958128724</updated>
       <workItem from="1738958130128" duration="972000" />
       <workItem from="1763499367039" duration="75000" />
-      <workItem from="1798207700913" duration="53000" />
+      <workItem from="1798207700913" duration="222000" />
     </task>
+    <task id="LOCAL-00001" summary="Fix homepage link and social markup&#10;&#10;Point the logo to the site root, remove the stray `aria-` fragment, and update IDE workspace metadata.">
+      <option name="closed" value="true" />
+      <created>1798207775404</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798207775404</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Fix homepage link and social markup&#10;&#10;Point the logo to the site root, remove the stray `aria-` fragment, and update IDE workspace metadata." />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix homepage link and social markup&#10;&#10;Point the logo to the site root, remove the stray `aria-` fragment, and update IDE workspace metadata." />
+    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REARRANGE_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
